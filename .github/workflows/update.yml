@@ -2,7 +2,7 @@ name: Update formula
 
 on:
   schedule:
-    - cron: "0 9 * * *"
+    - cron: "53 8 * * *"
       timezone: "Asia/Tokyo"
   workflow_dispatch:
 
